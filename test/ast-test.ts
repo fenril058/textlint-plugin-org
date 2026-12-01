@@ -6,6 +6,18 @@ import { parse as parseOrg } from "orga";
 
 import { parse } from "../src/org-to-ast";
 
+test("trailing newline should end at the start of the next line", () => {
+  const AST = parse("text\n");
+  const expected = {
+    start: { line: 1, column: 0 },
+    end: { line: 2, column: 0 },
+  };
+  assert.deepEqual(AST.range, [0, 5]);
+  assert.deepEqual(AST.loc, expected);
+  assert.deepEqual(AST.children[0].loc, expected);
+  testAST(AST);
+});
+
 test("compatible for Unist should have position", () => {
   const AST = parse("text");
 

@@ -41,7 +41,7 @@ export function parse(org: string): OrgNode {
         end: { line: position.end.line, column: position.end.column - 1 },
       };
       const range = src.locationToRange(positionCompensated);
-      node.loc = positionCompensated;
+      node.loc = src.rangeToLocation(range);
       node.range = range;
       node.raw = org.slice(range[0], range[1]);
       if (isPlanningTimestamp) {
