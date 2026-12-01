@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.5](https://github.com/fenril058/textlint-plugin-org/compare/v0.4.4...v0.4.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* Normalize AST locations from source ranges ([e41d742](https://github.com/fenril058/textlint-plugin-org/commit/e41d7423e35f13e8a2e5334115b17ebf36ba07f1))
+
 ## [0.4.4](https://github.com/fenril058/textlint-plugin-org/compare/v0.4.3...v0.4.4) (2026-10-22)
 
 
